@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#efe8dd"/>
+  <rect x="60" y="60" width="680" height="680" fill="none" stroke="#1c1c1c" stroke-width="1" opacity="0.3"/>
+  <g opacity="0.55" stroke="#1c1c1c" stroke-width="1.5" fill="none">
+    <rect x="330" y="360" width="140" height="100" rx="8"/>
+    <circle cx="400" cy="410" r="30"/>
+    <rect x="380" y="345" width="40" height="18" rx="3"/>
+  </g>
+  <text x="400" y="540" font-family="Georgia, serif" font-size="24" fill="#1c1c1c" text-anchor="middle">Photo envoyee par Salma</text>
+  <text x="400" y="575" font-family="Georgia, serif" font-size="14" letter-spacing="4" fill="#6b6459" text-anchor="middle">CLIENT TCM DECO</text>
+</svg>

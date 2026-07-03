@@ -1,0 +1,361 @@
+{
+  "categories": [
+    {
+      "slug": "miroirs",
+      "name": "Miroirs",
+      "image": "/categories/miroirs.svg"
+    },
+    {
+      "slug": "luminaires",
+      "name": "Luminaires",
+      "image": "/categories/luminaires.svg"
+    },
+    {
+      "slug": "vases-objets",
+      "name": "Vases & Objets deco",
+      "image": "/categories/vases-objets.svg"
+    },
+    {
+      "slug": "meubles-appoint",
+      "name": "Meubles d'appoint",
+      "image": "/categories/meubles-appoint.svg"
+    },
+    {
+      "slug": "textile-coussins",
+      "name": "Textile & Coussins",
+      "image": "/categories/textile-coussins.svg"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "slug": "miroir-soleil-laiton",
+      "name": "Miroir Soleil Laiton",
+      "reference": "TCM-MIR-001",
+      "category": "miroirs",
+      "price": 890,
+      "description": "Miroir rond a rayons style soleil, finition laiton brosse. Une piece maitresse qui apporte lumiere et caractere a votre entree ou salon.",
+      "availability": "En stock",
+      "images": [
+        "/products/miroir-soleil-laiton-1.svg",
+        "/products/miroir-soleil-laiton-2.svg",
+        "/products/miroir-soleil-laiton-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "author": "Sara",
+          "rating": 5,
+          "comment": "Recu emballe avec beaucoup de soin, tres beau rendu au dessus de la console.",
+          "photo": "/reviews/miroir-soleil-laiton-1.svg",
+          "date": "2026-03-12"
+        },
+        {
+          "id": "r2",
+          "author": "Yassine",
+          "rating": 5,
+          "comment": "Livraison rapide a domicile, exactement comme sur les photos.",
+          "photo": "/reviews/miroir-soleil-laiton-2.svg",
+          "date": "2026-04-02"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "slug": "miroir-arche-noir",
+      "name": "Miroir Arche Noir",
+      "reference": "TCM-MIR-002",
+      "category": "miroirs",
+      "price": 750,
+      "description": "Miroir en arche a cadre metallique noir mat, design epure pour un interieur contemporain.",
+      "availability": "En stock",
+      "images": [
+        "/products/miroir-arche-noir-1.svg",
+        "/products/miroir-arche-noir-2.svg",
+        "/products/miroir-arche-noir-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r3",
+          "author": "Imane",
+          "rating": 4,
+          "comment": "Tres elegant, va parfaitement avec ma decoration. Merci a l'equipe TCM deco.",
+          "photo": "/reviews/miroir-arche-noir-1.svg",
+          "date": "2026-02-20"
+        },
+        {
+          "id": "r4",
+          "author": "Omar",
+          "rating": 5,
+          "comment": "Qualite au rendez-vous, installe le jour meme de la reception.",
+          "photo": "/reviews/miroir-arche-noir-2.svg",
+          "date": "2026-05-01"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "slug": "lampadaire-arc-beige",
+      "name": "Lampadaire Arc Beige",
+      "reference": "TCM-LUM-001",
+      "category": "luminaires",
+      "price": 1450,
+      "description": "Lampadaire courbe a abat-jour beige, ideal pour eclairer un coin lecture ou un salon cocooning.",
+      "availability": "Sur commande",
+      "images": [
+        "/products/lampadaire-arc-beige-1.svg",
+        "/products/lampadaire-arc-beige-2.svg",
+        "/products/lampadaire-arc-beige-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r5",
+          "author": "Salma",
+          "rating": 5,
+          "comment": "Superbe lumiere d'ambiance, exactement ce que je cherchais.",
+          "photo": "/reviews/lampadaire-arc-beige-1.svg",
+          "date": "2026-01-18"
+        },
+        {
+          "id": "r6",
+          "author": "Mehdi",
+          "rating": 4,
+          "comment": "Tres satisfait, montage simple et rapide.",
+          "photo": "/reviews/lampadaire-arc-beige-2.svg",
+          "date": "2026-03-29"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "slug": "suspension-rotin-lune",
+      "name": "Suspension Rotin Lune",
+      "reference": "TCM-LUM-002",
+      "category": "luminaires",
+      "price": 620,
+      "description": "Suspension artisanale en rotin tresse, forme lune, pour une lumiere douce et naturelle.",
+      "availability": "En stock",
+      "images": [
+        "/products/suspension-rotin-lune-1.svg",
+        "/products/suspension-rotin-lune-2.svg",
+        "/products/suspension-rotin-lune-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r7",
+          "author": "Nour",
+          "rating": 5,
+          "comment": "Magnifique, apporte une touche boheme chic a la salle a manger.",
+          "photo": "/reviews/suspension-rotin-lune-1.svg",
+          "date": "2026-02-08"
+        },
+        {
+          "id": "r8",
+          "author": "Adam",
+          "rating": 5,
+          "comment": "Recue rapidement, tres bien emballee.",
+          "photo": "/reviews/suspension-rotin-lune-2.svg",
+          "date": "2026-04-15"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "slug": "vase-ceramique-organique",
+      "name": "Vase Ceramique Organique",
+      "reference": "TCM-VAS-001",
+      "category": "vases-objets",
+      "price": 340,
+      "description": "Vase en ceramique aux formes organiques, glacure artisanale beige sable.",
+      "availability": "En stock",
+      "images": [
+        "/products/vase-ceramique-organique-1.svg",
+        "/products/vase-ceramique-organique-2.svg",
+        "/products/vase-ceramique-organique-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r9",
+          "author": "Lina",
+          "rating": 5,
+          "comment": "Tres bel objet, encore plus beau en vrai.",
+          "photo": "/reviews/vase-ceramique-organique-1.svg",
+          "date": "2026-01-30"
+        },
+        {
+          "id": "r10",
+          "author": "Rayan",
+          "rating": 4,
+          "comment": "Bonne qualite, livraison a domicile sans souci.",
+          "photo": "/reviews/vase-ceramique-organique-2.svg",
+          "date": "2026-03-05"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "slug": "set-bougies-albatre",
+      "name": "Set de Bougies Albatre",
+      "reference": "TCM-VAS-002",
+      "category": "vases-objets",
+      "price": 280,
+      "description": "Set de 3 bougies parfumees dans des contenants en albatre, pour une ambiance feutree.",
+      "availability": "En stock",
+      "images": [
+        "/products/set-bougies-albatre-1.svg",
+        "/products/set-bougies-albatre-2.svg",
+        "/products/set-bougies-albatre-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r11",
+          "author": "Khadija",
+          "rating": 5,
+          "comment": "Sent tres bon, parfait pour offrir.",
+          "photo": "/reviews/set-bougies-albatre-1.svg",
+          "date": "2026-02-14"
+        },
+        {
+          "id": "r12",
+          "author": "Hamza",
+          "rating": 5,
+          "comment": "Livraison soignee, objets bien proteges.",
+          "photo": "/reviews/set-bougies-albatre-2.svg",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "slug": "table-basse-travertin",
+      "name": "Table Basse Travertin",
+      "reference": "TCM-MEU-001",
+      "category": "meubles-appoint",
+      "price": 2400,
+      "description": "Table basse en travertin naturel, pietement metal noir, pour un salon au style intemporel.",
+      "availability": "Sur commande",
+      "images": [
+        "/products/table-basse-travertin-1.svg",
+        "/products/table-basse-travertin-2.svg",
+        "/products/table-basse-travertin-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r13",
+          "author": "Douae",
+          "rating": 5,
+          "comment": "Tres haut de gamme, exactement comme decrit.",
+          "photo": "/reviews/table-basse-travertin-1.svg",
+          "date": "2026-01-10"
+        },
+        {
+          "id": "r14",
+          "author": "Youssef",
+          "rating": 4,
+          "comment": "Livree a domicile avec precaution, tres content.",
+          "photo": "/reviews/table-basse-travertin-2.svg",
+          "date": "2026-03-18"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "slug": "console-bois-naturel",
+      "name": "Console Bois Naturel",
+      "reference": "TCM-MEU-002",
+      "category": "meubles-appoint",
+      "price": 1690,
+      "description": "Console en bois massif finition naturelle, lignes epurees pour entree ou couloir.",
+      "availability": "En stock",
+      "images": [
+        "/products/console-bois-naturel-1.svg",
+        "/products/console-bois-naturel-2.svg",
+        "/products/console-bois-naturel-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r15",
+          "author": "Chaimae",
+          "rating": 5,
+          "comment": "Superbe finition, tres bonne qualite de bois.",
+          "photo": "/reviews/console-bois-naturel-1.svg",
+          "date": "2026-02-27"
+        },
+        {
+          "id": "r16",
+          "author": "Anas",
+          "rating": 5,
+          "comment": "Recue en parfait etat, montage facile.",
+          "photo": "/reviews/console-bois-naturel-2.svg",
+          "date": "2026-04-09"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "slug": "coussin-lin-terracotta",
+      "name": "Coussin Lin Terracotta",
+      "reference": "TCM-TEX-001",
+      "category": "textile-coussins",
+      "price": 180,
+      "description": "Coussin en lin lave coloris terracotta, housse dehoussable, garnissage moelleux inclus.",
+      "availability": "En stock",
+      "images": [
+        "/products/coussin-lin-terracotta-1.svg",
+        "/products/coussin-lin-terracotta-2.svg",
+        "/products/coussin-lin-terracotta-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r17",
+          "author": "Meryem",
+          "rating": 5,
+          "comment": "Tres doux et de belle couleur, va bien avec mon canape.",
+          "photo": "/reviews/coussin-lin-terracotta-1.svg",
+          "date": "2026-01-25"
+        },
+        {
+          "id": "r18",
+          "author": "Ilyas",
+          "rating": 4,
+          "comment": "Bon rapport qualite prix, livraison rapide.",
+          "photo": "/reviews/coussin-lin-terracotta-2.svg",
+          "date": "2026-03-11"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "slug": "plaid-laine-chine",
+      "name": "Plaid Laine Chine",
+      "reference": "TCM-TEX-002",
+      "category": "textile-coussins",
+      "price": 320,
+      "description": "Plaid en laine chinee, tissage epais et chaud, parfait pour habiller un canape ou un lit.",
+      "availability": "En stock",
+      "images": [
+        "/products/plaid-laine-chine-1.svg",
+        "/products/plaid-laine-chine-2.svg",
+        "/products/plaid-laine-chine-3.svg"
+      ],
+      "reviews": [
+        {
+          "id": "r19",
+          "author": "Hajar",
+          "rating": 5,
+          "comment": "Tres chaud et agreable, superbe couleur en vrai.",
+          "photo": "/reviews/plaid-laine-chine-1.svg",
+          "date": "2026-02-05"
+        },
+        {
+          "id": "r20",
+          "author": "Amine",
+          "rating": 5,
+          "comment": "Recu vite, tres bien emballe, je recommande.",
+          "photo": "/reviews/plaid-laine-chine-2.svg",
+          "date": "2026-04-28"
+        }
+      ]
+    }
+  ]
+}
