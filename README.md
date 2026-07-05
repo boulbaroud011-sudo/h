@@ -75,6 +75,34 @@ modifications faites depuis l'admin seraient perdues au redemarrage. Pour ce
 type d'hebergement il faudrait migrer vers une base de donnees et un service
 de stockage de fichiers (S3 ou equivalent).
 
+## Deploiement sur Netlify
+
+Le projet contient deja `netlify.toml` (build via `@netlify/plugin-nextjs`).
+Etapes pour mettre le site en ligne avec votre propre compte Netlify :
+
+1. Sur [app.netlify.com](https://app.netlify.com), cliquez **Add new site →
+   Import an existing project**.
+2. Choisissez **GitHub** et selectionnez le depot `boulbaroud011-sudo/h`.
+3. Branche a deployer : `claude/tcm-deco-ecommerce-site-1pegxx` (ou `main`
+   apres fusion).
+4. Build command : `npm run build` (deja configure dans `netlify.toml`,
+   Netlify le detecte automatiquement).
+5. Dans **Site settings → Environment variables**, ajoutez `ADMIN_PASSWORD`
+   avec un mot de passe fort.
+6. Cliquez **Deploy site**. Netlify vous donne un lien public en quelques
+   minutes (ex. `https://votre-site.netlify.app`).
+
+**Limite a savoir** : Netlify execute le site sur des fonctions serverless a
+systeme de fichiers ephemere. Le catalogue et les photos de depart
+s'afficheront normalement, mais les actions de l'espace admin qui ecrivent
+sur le disque (changer une photo, ajouter/supprimer un produit ou un avis) ne
+seront **pas conservees** durablement sur ce type d'hebergement — chaque
+nouvelle instance repart des fichiers du depot Git. Ce mode d'hebergement
+convient pour montrer le site et le catalogue de depart ; pour une gestion
+de contenu qui reste sauvegardee au quotidien, un VPS/serveur avec disque
+persistant (ou une migration vers une base de donnees + stockage S3/R2)
+reste necessaire.
+
 ## Stack technique
 
 Next.js (App Router) + TypeScript + Tailwind CSS. Les mutations admin
